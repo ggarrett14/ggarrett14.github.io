@@ -1,14 +1,31 @@
 
+<!DOCTYPE html>
 <html>
 <head>
-  <title>Basic Web Page</title>
-  <meta name="viewport" content="width=device-width,initial-scale=1" >
-  <link href="style.css" rel="stylesheet">
+    <title>About Me</title>
 </head>
-<body>
-  <h1>Hello World!</h1>
-  <p>My name is Grayson Garrett. I am a currently a freshman at Gonzaga University studying Nursing.</p>
 
-  <script src="script.js"></script>
+<body>
+
+    <h1>About Me</h1>
+
+    <h2>Grayson Garrett</h2>
+
+    <img src="/Users/graysongarrett/Desktop/IMG_1937.jpeg" alt="Photo of me" width="200">
+
+    <h3>My Interests</h3>
+    <ul>
+        <li>Weightlifting and fitness</li>
+        <li>Hiking</li>
+        <li>Traveling</li>
+        <li>Music</li>
+        <li>Spending time with friends and family</li>
+    </ul>
+
+    <h3>Fun Fact
+    </h3>
+    <p>I have 3 older siblings!
+    </p>
+
 </body>
 </html>
