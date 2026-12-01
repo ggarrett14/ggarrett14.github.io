@@ -25,7 +25,7 @@
     </ul>
 
     <h3>Fun Fact</h3>
-    <p>I have 3 older siblings</p>
+    <p>I have 3 older siblings!</p>
 
 </body>
 </html>
