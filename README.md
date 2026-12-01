@@ -5,7 +5,7 @@
 
 <body>
 
-    <h1>About Me</h1>
+    <h1>All About Me</h1>
 
     <h2>Grayson Garrett</h2>
 
