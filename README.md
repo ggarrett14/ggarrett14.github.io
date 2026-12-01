@@ -9,7 +9,7 @@
 
     <h2>Grayson Garrett</h2>
 
-    <img src="myphoto.jpg" alt="Photo of me" width="200">
+    <img src="IMG_1937.jpeg" alt="Photo of me" width="200">
 
     <h3>Academics</h3>
     <p>I am currently a freshman at Gonzaga University studying nursing, with a minor in Spanish.</p>
